@@ -89,7 +89,7 @@ router.post('/getDirDetails',  (req, res) => {
         dirList.push(fileInfo);
       } else {
         fileInfo.type = 'file';
-        fileInfo.exposionType = await utils.getFileExpansionType(curFilePath);
+        fileInfo.expansionType = await utils.getFileExpansionType(curFilePath);
         fileInfo.size = utils.getFileSize(stats.size);
 
         fileList.push(fileInfo);
